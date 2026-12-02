@@ -5,3 +5,10 @@ Register new student
 View student records
 Update student information
 Search for students 
+
+
+
+## Project Objectives
+- Simplify student data management.
+- Reduce errors in student records.
+
